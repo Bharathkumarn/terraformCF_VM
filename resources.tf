@@ -113,6 +113,9 @@ resource "azurerm_linux_virtual_machine" "VM" {
 resource "azurerm_resource_group" "countdemo" {
 
     count = 2
+    # count.0 -->0+1=1
+    # count.1 -->1+1=2
+
     name = "Count-rg-${count.index + 1}"
     location = var.location
   
